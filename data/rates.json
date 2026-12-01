@@ -1,30 +1,30 @@
 {
-  "as_of": "2026-11-27T21:51:54Z",
+  "as_of": "2026-12-01T03:40:32Z",
   "rates": {
     "SOFR": {
-      "value": 3.95,
-      "date": "2026-11-25",
+      "value": 3.98,
+      "date": "2026-11-27",
       "unit": "%",
       "source": "NY Fed",
       "ok": true
     },
     "EFFR": {
       "value": 3.88,
-      "date": "2026-11-25",
+      "date": "2026-11-27",
       "unit": "%",
       "source": "NY Fed",
       "ok": true
     },
     "ESTR": {
-      "value": 2.445,
-      "date": "2026-11-26",
+      "value": 2.443,
+      "date": "2026-11-27",
       "unit": "%",
       "source": "ECB",
       "ok": true
     },
     "SONIA": {
-      "value": 3.9855,
-      "date": "25 Nov 2026",
+      "value": 3.9857,
+      "date": "26 Nov 2026",
       "unit": "%",
       "source": "BoE",
       "ok": true
@@ -53,40 +53,75 @@
   },
   "news": [
     {
-      "time": "2026-11-25T00:30:00Z",
+      "time": "2026-11-30T01:05:00Z",
+      "currency": "JPY",
+      "title": "BOJ Gov Ueda Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": "2026-11-30T13:30:00Z",
+      "currency": "CAD",
+      "title": "GDP m/m",
+      "forecast": "-0.1%",
+      "previous": "0.0%"
+    },
+    {
+      "time": "2026-12-01T08:15:00Z",
       "currency": "AUD",
+      "title": "RBA Gov Bullock Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "time": "2026-12-02T00:30:00Z",
+      "currency": "AUD",
+      "title": "GDP q/q",
+      "forecast": "0.5%",
+      "previous": "0.4%"
+    },
+    {
+      "time": "2026-12-02T07:30:00Z",
+      "currency": "CHF",
       "title": "CPI m/m",
-      "forecast": "0.4%",
-      "previous": "0.8%"
+      "forecast": "-0.2%",
+      "previous": "0.2%"
     },
     {
-      "time": "2026-11-25T00:30:00Z",
-      "currency": "AUD",
-      "title": "CPI y/y",
-      "forecast": "4.7%",
-      "previous": "4.3%"
+      "time": "2026-12-04T13:30:00Z",
+      "currency": "CAD",
+      "title": "Employment Change",
+      "forecast": "19.2K",
+      "previous": "-4.7K"
     },
     {
-      "time": "2026-11-25T00:30:00Z",
-      "currency": "AUD",
-      "title": "Trimmed Mean CPI m/m",
-      "forecast": "0.3%",
-      "previous": "0.3%"
+      "time": "2026-12-04T13:30:00Z",
+      "currency": "CAD",
+      "title": "Unemployment Rate",
+      "forecast": "6.7%",
+      "previous": "6.7%"
     },
     {
-      "time": "2026-11-25T13:30:00Z",
+      "time": "2026-12-04T13:30:00Z",
       "currency": "USD",
-      "title": "Core PCE Price Index m/m",
+      "title": "Average Hourly Earnings m/m",
       "forecast": "0.3%",
-      "previous": "0.3%"
+      "previous": "0.4%"
     },
     {
-      "time": "2026-11-25T13:30:00Z",
+      "time": "2026-12-04T13:30:00Z",
       "currency": "USD",
-      "title": "Prelim GDP q/q",
-      "forecast": "3.5%",
-      "previous": "3.4%"
+      "title": "Non-Farm Employment Change",
+      "forecast": "94K",
+      "previous": "165K"
+    },
+    {
+      "time": "2026-12-04T13:30:00Z",
+      "currency": "USD",
+      "title": "Unemployment Rate",
+      "forecast": "4.1%",
+      "previous": "4.1%"
     }
   ],
-  "news_as_of": "2026-11-27T21:51:54Z"
+  "news_as_of": "2026-12-01T03:40:32Z"
 }
