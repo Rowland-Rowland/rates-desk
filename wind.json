@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "yields": {
     "series": "DFII10",
-    "value": 2.78,
-    "asof": "2026-11-30",
-    "dir": "flat",
-    "change": 0.01,
+    "value": 2.88,
+    "asof": "2026-12-01",
+    "dir": "rising",
+    "change": 0.09,
     "lookback": 5
   },
   "dollar": {
