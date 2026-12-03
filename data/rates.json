@@ -1,30 +1,30 @@
 {
-  "as_of": "2026-12-02T11:39:43Z",
+  "as_of": "2026-12-03T15:44:03Z",
   "rates": {
     "SOFR": {
-      "value": 4.03,
-      "date": "2026-11-30",
+      "value": 3.99,
+      "date": "2026-12-02",
       "unit": "%",
       "source": "NY Fed",
       "ok": true
     },
     "EFFR": {
       "value": 3.89,
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "unit": "%",
       "source": "NY Fed",
       "ok": true
     },
     "ESTR": {
       "value": 2.444,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "unit": "%",
       "source": "ECB",
       "ok": true
     },
     "SONIA": {
-      "value": 3.9855,
-      "date": "30 Nov 2026",
+      "value": 3.9854,
+      "date": "01 Dec 2026",
       "unit": "%",
       "source": "BoE",
       "ok": true
@@ -37,15 +37,15 @@
       "ok": true
     },
     "WTI": {
-      "value": 82.24,
-      "date": "2026-11-24",
+      "value": 86.72,
+      "date": "2026-12-01",
       "unit": "$",
       "source": "FRED",
       "ok": true
     },
     "BRENT": {
-      "value": 91.8,
-      "date": "2026-11-24",
+      "value": 98.28,
+      "date": "2026-12-01",
       "unit": "$",
       "source": "FRED",
       "ok": true
@@ -123,5 +123,5 @@
       "previous": "4.1%"
     }
   ],
-  "news_as_of": "2026-12-02T11:39:43Z"
+  "news_as_of": "2026-12-03T15:44:03Z"
 }
