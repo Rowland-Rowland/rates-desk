@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "vix": {
     "series": "VIXCLS",
-    "value": 18.46,
-    "asof": "2026-12-03"
+    "value": 21.67,
+    "asof": "2026-12-04"
   },
   "vix3m": {
     "series": "VXVCLS",
-    "value": 20.31,
-    "asof": "2026-12-03"
+    "value": 22.54,
+    "asof": "2026-12-04"
   },
-  "ratio": 0.9089,
+  "ratio": 0.9614,
   "structure": "contango",
-  "regime": "calm-pin",
-  "play": "fade"
+  "regime": "mixed",
+  "play": "mixed"
 }
