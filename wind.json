@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "yields": {
     "series": "DFII10",
-    "value": 2.95,
-    "asof": "2026-12-03",
+    "value": 2.9,
+    "asof": "2026-12-04",
     "dir": "rising",
-    "change": 0.22,
+    "change": 0.11,
     "lookback": 5
   },
   "dollar": {
     "series": "DTWEXBGS",
-    "value": 123.9881,
-    "asof": "2026-11-27",
+    "value": 124.5892,
+    "asof": "2026-12-04",
     "dir": "rising",
-    "change": 0.4628,
+    "change": 0.6011,
     "lookback": 5,
     "note": "Broad trade-weighted USD proxy for DXY; FRED H.10 lags ~1 week."
   }
