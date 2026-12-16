@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-15T10:40:07Z",
+  "as_of": "2026-12-16T06:24:09Z",
   "rates": {
     "SOFR": {
-      "value": 4.13,
-      "date": "2026-12-11",
+      "value": 4.14,
+      "date": "2026-12-14",
       "unit": "%",
       "source": "NY Fed",
       "ok": true
     },
     "EFFR": {
       "value": 4.14,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "unit": "%",
       "source": "NY Fed",
       "ok": true
@@ -30,8 +30,8 @@
       "ok": true
     },
     "TONA": {
-      "value": 1.227,
-      "date": "2026-10-01",
+      "value": 1.228,
+      "date": "2026-11-01",
       "unit": "%",
       "source": "FRED",
       "ok": true
@@ -200,5 +200,5 @@
       "previous": ""
     }
   ],
-  "news_as_of": "2026-12-15T10:40:07Z"
+  "news_as_of": "2026-12-16T06:24:09Z"
 }
