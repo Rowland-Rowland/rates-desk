@@ -1,23 +1,23 @@
 {
-  "as_of": "2026-12-17T18:15:44Z",
+  "as_of": "2026-12-18T18:00:08Z",
   "rates": {
     "SOFR": {
-      "value": 4.18,
-      "date": "2026-12-16",
+      "value": 4.17,
+      "date": "2026-12-17",
       "unit": "%",
       "source": "NY Fed",
       "ok": true
     },
     "EFFR": {
       "value": 4.14,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "unit": "%",
       "source": "NY Fed",
       "ok": true
     },
     "ESTR": {
       "value": 2.443,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "unit": "%",
       "source": "ECB",
       "ok": true
@@ -27,7 +27,7 @@
       "date": "15 Dec 2026",
       "unit": "%",
       "source": "BoE",
-      "ok": true
+      "ok": false
     },
     "TONA": {
       "value": 1.228,
@@ -179,14 +179,14 @@
       "previous": ""
     },
     {
-      "time": "2026-12-18T03:30:00Z",
+      "time": "2026-12-18T02:53:00Z",
       "currency": "JPY",
       "title": "BOJ Policy Rate",
       "forecast": "<1.50%",
       "previous": "<1.25%"
     },
     {
-      "time": "2026-12-18T03:30:00Z",
+      "time": "2026-12-18T02:53:00Z",
       "currency": "JPY",
       "title": "Monetary Policy Statement",
       "forecast": "",
@@ -200,5 +200,5 @@
       "previous": ""
     }
   ],
-  "news_as_of": "2026-12-17T18:15:44Z"
+  "news_as_of": "2026-12-18T18:00:08Z"
 }
