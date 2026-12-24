@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-23T19:29:52Z",
+  "as_of": "2026-12-24T19:27:08Z",
   "rates": {
     "SOFR": {
-      "value": 4.17,
-      "date": "2026-12-22",
+      "value": 4.19,
+      "date": "2026-12-23",
       "unit": "%",
       "source": "NY Fed",
       "ok": true
     },
     "EFFR": {
       "value": 4.14,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "unit": "%",
       "source": "NY Fed",
       "ok": true
@@ -20,11 +20,11 @@
       "date": "2026-12-22",
       "unit": "%",
       "source": "ECB",
-      "ok": true
+      "ok": false
     },
     "SONIA": {
-      "value": 3.9842,
-      "date": "21 Dec 2026",
+      "value": 3.9848,
+      "date": "22 Dec 2026",
       "unit": "%",
       "source": "BoE",
       "ok": true
@@ -74,12 +74,12 @@
       "previous": "4.3%"
     },
     {
-      "time": "2026-12-24T01:05:00Z",
+      "time": "2026-12-24T03:44:00Z",
       "currency": "JPY",
       "title": "BOJ Gov Ueda Speaks",
       "forecast": "",
       "previous": ""
     }
   ],
-  "news_as_of": "2026-12-23T19:29:52Z"
+  "news_as_of": "2026-12-24T19:27:08Z"
 }
